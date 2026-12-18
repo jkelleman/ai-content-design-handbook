@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/card.gif" alt="A handbook for writing in AI products. Gives teams templates for the words in assistants and agents: errors, confirmations and handoffs. Animation: One reply hits a dead end; the rewritten reply branches into three ways forward." width="100%"></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card.png"><img src="assets/card.gif" alt="A handbook for writing in AI products. Gives teams templates for the words in assistants and agents: errors, confirmations and handoffs. Animation: One reply hits a dead end; the rewritten reply branches into three ways forward." width="100%"></picture></p>
 
 # AI Content Design Handbook
 
