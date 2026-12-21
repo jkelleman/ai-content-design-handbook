@@ -3,17 +3,17 @@
 # AI Content Design Handbook
 
 <p>
-  <a href="https://jkelleman.github.io/ai-content-design-handbook/"><img alt="Read online" src="https://img.shields.io/badge/read-online-C2410C"></a>
-  <img alt="29 guides" src="https://img.shields.io/badge/guides-29-1C1A27">
-  <a href="resources/industry-examples.md"><img alt="Examples from 11 companies" src="https://img.shields.io/badge/examples-11%20companies-C2410C"></a>
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1C1A27"></a>
-  <a href="CONTRIBUTING.md"><img alt="Contributions welcome" src="https://img.shields.io/badge/contributions-welcome-1B7F4B"></a>
+  <a href="https://jkelleman.github.io/ai-content-design-handbook/"><img alt="Read online" src="https://img.shields.io/badge/read-online-2347e8"></a>
+  <img alt="29 guides" src="https://img.shields.io/badge/guides-29-ffe066">
+  <a href="resources/industry-examples.md"><img alt="Examples from 11 companies" src="https://img.shields.io/badge/examples-11%20companies-2347e8"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-ffe066"></a>
+  <a href="CONTRIBUTING.md"><img alt="Contributions welcome" src="https://img.shields.io/badge/contributions-welcome-2347e8"></a>
   <br>
-  <img alt="AI content" src="https://img.shields.io/badge/AI-content%20strategy-5E5A6B">
-  <img alt="Agentic AI" src="https://img.shields.io/badge/agentic-AI%20patterns-5E5A6B">
-  <img alt="LLM as a judge" src="https://img.shields.io/badge/LLM--as--a--judge-evaluation-5E5A6B">
-  <img alt="EU AI Act" src="https://img.shields.io/badge/EU%20AI%20Act-Article%2050-5E5A6B">
-  <img alt="WCAG" src="https://img.shields.io/badge/accessibility-WCAG-5E5A6B">
+  <img alt="AI content" src="https://img.shields.io/badge/AI-content%20strategy-ffe066">
+  <img alt="Agentic AI" src="https://img.shields.io/badge/agentic-AI%20patterns-2347e8">
+  <img alt="LLM as a judge" src="https://img.shields.io/badge/LLM--as--a--judge-evaluation-ffe066">
+  <img alt="EU AI Act" src="https://img.shields.io/badge/EU%20AI%20Act-Article%2050-2347e8">
+  <img alt="WCAG" src="https://img.shields.io/badge/accessibility-WCAG-ffe066">
 </p>
 
 **Templates, workflows, and ethical guidelines for designing the words in AI products: assistants, agents, and everything around them.** Every guide includes examples from how Google, Microsoft, Apple, Amazon, Meta, IBM, Salesforce, Adobe, Atlassian, and Shopify design their own content, linked to the public source so you can check it.

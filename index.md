@@ -25,7 +25,7 @@ If you read three pages, read these. Together they cover what changes when AI ac
 
 - **Templates and frameworks** are written to be used as-is: copy a template, follow the steps, check against the list at the end.
 - **Industry reference** is compiled from public sources. [How 11 leading companies design content for AI](resources/industry-examples.md) paraphrases each company's published guidance and links to it. Every other page draws on it where a company's example helps.
-- **Examples** use a fictional product, DataFlow. Numbers in sample dashboards and test results are illustrative.
+- **Examples** use a sample product, DataFlow. Numbers in sample dashboards and test results are illustrative.
 
 Each guide opens with an **In brief** summary, so you can skim the whole handbook in a few minutes.
 
